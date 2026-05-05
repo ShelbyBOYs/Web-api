@@ -41,7 +41,9 @@ namespace Web_api.Controllers
         public IActionResult Create(Movie movie) {
 
             _movieService.Create(movie);
+
             return Created("", movie);
+
 
         }
 
